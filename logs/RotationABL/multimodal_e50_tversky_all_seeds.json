@@ -1,0 +1,677 @@
+[
+    {
+        "model_name": "PAGeN_R2_Maxpool",
+        "num_seeds": 5,
+        "num_trainable_params": 2907042,
+        "num_total_params": 2907042,
+        "params_phase_1": 2907042,
+        "params_phase_2": "N/A",
+        "params_phase_ft": "N/A",
+        "test_metrics/IOU_floods/mean": 0.8288248698412535,
+        "test_metrics/IOU_floods/std": 0.005473067603051002,
+        "test_metrics/IOU_floods/values": [
+            0.8342823778116968,
+            0.8324881058437743,
+            0.8281710917959069,
+            0.8186627921055818,
+            0.8305199816493074
+        ],
+        "test_metrics/IOU_non_floods/mean": 0.9745496243382984,
+        "test_metrics/IOU_non_floods/std": 0.0006147670924653388,
+        "test_metrics/IOU_non_floods/values": [
+            0.9748416809854578,
+            0.974848511691628,
+            0.9743011107623513,
+            0.9734854718775308,
+            0.9752713463745237
+        ],
+        "test_metrics/Avg_IOU/mean": 0.9016872470897758,
+        "test_metrics/Avg_IOU/std": 0.0030119709095799605,
+        "test_metrics/Avg_IOU/values": [
+            0.9045620293985772,
+            0.9036683087677011,
+            0.901236101279129,
+            0.8960741319915563,
+            0.9028956640119156
+        ],
+        "test_metrics/ACC_floods/mean": 0.8843241788735474,
+        "test_metrics/ACC_floods/std": 0.01613389950051986,
+        "test_metrics/ACC_floods/values": [
+            0.905860882585122,
+            0.8953069824733605,
+            0.8880799383145459,
+            0.8614426670295223,
+            0.8709304239651863
+        ],
+        "test_metrics/ACC_non_floods/mean": 0.9905211857507444,
+        "test_metrics/ACC_non_floods/std": 0.002010889737144064,
+        "test_metrics/ACC_non_floods/values": [
+            0.9878440655961661,
+            0.9893086899431992,
+            0.9897508066300895,
+            0.9925962242816145,
+            0.9931061423026531
+        ],
+        "test_metrics/Avg_ACC/mean": 0.9374226823121459,
+        "test_metrics/Avg_ACC/std": 0.00710561311780183,
+        "test_metrics/Avg_ACC/values": [
+            0.9468524740906441,
+            0.9423078362082798,
+            0.9389153724723177,
+            0.9270194456555685,
+            0.9320182831339197
+        ],
+        "test_metrics/Loss/mean": 0.17384463559215269,
+        "test_metrics/Loss/std": 0.00688256650358996,
+        "test_metrics/Loss/values": [
+            0.1734030949572722,
+            0.17616691707322996,
+            0.163405934193482,
+            0.17157858616362015,
+            0.18466864557315907
+        ],
+        "bolivia_metrics/IOU_floods/mean": 0.8326730800726327,
+        "bolivia_metrics/IOU_floods/std": 0.001824123915117001,
+        "bolivia_metrics/IOU_floods/values": [
+            0.8340237568453922,
+            0.8323952600422393,
+            0.8322058395347678,
+            0.8350473906977597,
+            0.8296931532430052
+        ],
+        "bolivia_metrics/IOU_non_floods/mean": 0.9666052799203486,
+        "bolivia_metrics/IOU_non_floods/std": 0.00025945387519698074,
+        "bolivia_metrics/IOU_non_floods/values": [
+            0.9667678667551949,
+            0.9662374038638367,
+            0.9665333609571224,
+            0.9670000282776108,
+            0.9664877397479782
+        ],
+        "bolivia_metrics/Avg_IOU/mean": 0.8996391799964908,
+        "bolivia_metrics/Avg_IOU/std": 0.0010064683955987,
+        "bolivia_metrics/Avg_IOU/values": [
+            0.9003958118002935,
+            0.899316331953038,
+            0.899369600245945,
+            0.9010237094876852,
+            0.8980904464954917
+        ],
+        "bolivia_metrics/ACC_floods/mean": 0.8794413277879615,
+        "bolivia_metrics/ACC_floods/std": 0.0071031563467190304,
+        "bolivia_metrics/ACC_floods/values": [
+            0.8830570800405381,
+            0.8861777361813359,
+            0.8784937780706757,
+            0.8833616693710508,
+            0.8661163752762071
+        ],
+        "bolivia_metrics/ACC_non_floods/mean": 0.9891404352843217,
+        "bolivia_metrics/ACC_non_floods/std": 0.0013168267659391963,
+        "bolivia_metrics/ACC_non_floods/values": [
+            0.9886308811441943,
+            0.9875053212423996,
+            0.9892439953628217,
+            0.9888113348487161,
+            0.9915106438234766
+        ],
+        "bolivia_metrics/Avg_ACC/mean": 0.9342908815361417,
+        "bolivia_metrics/Avg_ACC/std": 0.002909359188626453,
+        "bolivia_metrics/Avg_ACC/values": [
+            0.9358439805923662,
+            0.9368415287118678,
+            0.9338688867167487,
+            0.9360865021098834,
+            0.9288135095498419
+        ],
+        "bolivia_metrics/Loss/mean": 0.16542945742607118,
+        "bolivia_metrics/Loss/std": 0.018444381706398897,
+        "bolivia_metrics/Loss/values": [
+            0.18616851568222045,
+            0.16431279331445695,
+            0.1698574513196945,
+            0.1314862012863159,
+            0.175322325527668
+        ]
+    },
+    {
+        "model_name": "PAGeN_R4_Maxpool",
+        "num_seeds": 5,
+        "num_trainable_params": 1566930,
+        "num_total_params": 1566930,
+        "params_phase_1": 1566930,
+        "params_phase_2": "N/A",
+        "params_phase_ft": "N/A",
+        "test_metrics/IOU_floods/mean": 0.8325341817894346,
+        "test_metrics/IOU_floods/std": 0.006530621751620981,
+        "test_metrics/IOU_floods/values": [
+            0.8289124206743095,
+            0.8258680345383855,
+            0.8383014062938792,
+            0.8422848928631557,
+            0.8273041545774431
+        ],
+        "test_metrics/IOU_non_floods/mean": 0.9747828526041797,
+        "test_metrics/IOU_non_floods/std": 0.0012204407463498157,
+        "test_metrics/IOU_non_floods/values": [
+            0.9741138694784865,
+            0.9735892041604641,
+            0.9760515365473218,
+            0.9764562524429585,
+            0.9737034003916681
+        ],
+        "test_metrics/Avg_IOU/mean": 0.9036585171968072,
+        "test_metrics/Avg_IOU/std": 0.0038730525618412676,
+        "test_metrics/Avg_IOU/values": [
+            0.901513145076398,
+            0.8997286193494248,
+            0.9071764714206005,
+            0.9093705726530571,
+            0.9005037774845557
+        ],
+        "test_metrics/ACC_floods/mean": 0.8972981016841699,
+        "test_metrics/ACC_floods/std": 0.003992916875622248,
+        "test_metrics/ACC_floods/values": [
+            0.8979881389023516,
+            0.8969897763392659,
+            0.8899619969901331,
+            0.9000184995206942,
+            0.9015320966684045
+        ],
+        "test_metrics/ACC_non_floods/mean": 0.9889673293603245,
+        "test_metrics/ACC_non_floods/std": 0.0015380512366140295,
+        "test_metrics/ACC_non_floods/values": [
+            0.9881931088861267,
+            0.9877985758831593,
+            0.9912687189266449,
+            0.9902884517142942,
+            0.9872877913913968
+        ],
+        "test_metrics/Avg_ACC/mean": 0.9431327155222471,
+        "test_metrics/Avg_ACC/std": 0.0015873931645574654,
+        "test_metrics/Avg_ACC/values": [
+            0.9430906238942391,
+            0.9423941761112127,
+            0.940615357958389,
+            0.9451534756174942,
+            0.9444099440299006
+        ],
+        "test_metrics/Loss/mean": 0.16741231443360446,
+        "test_metrics/Loss/std": 0.010278459587412147,
+        "test_metrics/Loss/values": [
+            0.1799201600253582,
+            0.15996437681217987,
+            0.16842800580585995,
+            0.17655703499913217,
+            0.1521919945254922
+        ],
+        "bolivia_metrics/IOU_floods/mean": 0.831400297113522,
+        "bolivia_metrics/IOU_floods/std": 0.0036567301717892278,
+        "bolivia_metrics/IOU_floods/values": [
+            0.836897361693292,
+            0.8316833219940863,
+            0.8311381755878655,
+            0.8253803422086471,
+            0.8319022840837196
+        ],
+        "bolivia_metrics/IOU_non_floods/mean": 0.9662295494158559,
+        "bolivia_metrics/IOU_non_floods/std": 0.000558718767001517,
+        "bolivia_metrics/IOU_non_floods/values": [
+            0.9670335896355758,
+            0.9658838093729993,
+            0.9667579151488318,
+            0.9656160264151041,
+            0.9658564065067686
+        ],
+        "bolivia_metrics/Avg_IOU/mean": 0.898814923264689,
+        "bolivia_metrics/Avg_IOU/std": 0.0020469290508001027,
+        "bolivia_metrics/Avg_IOU/values": [
+            0.901965475664434,
+            0.8987835656835428,
+            0.8989480453683487,
+            0.8954981843118757,
+            0.8988793452952442
+        ],
+        "bolivia_metrics/ACC_floods/mean": 0.8811149077094328,
+        "bolivia_metrics/ACC_floods/std": 0.013088364441161964,
+        "bolivia_metrics/ACC_floods/values": [
+            0.8928454735256491,
+            0.8902260052832404,
+            0.8677306987279242,
+            0.8627409716953442,
+            0.8920313893150063
+        ],
+        "bolivia_metrics/ACC_non_floods/mean": 0.9884430379407929,
+        "bolivia_metrics/ACC_non_floods/std": 0.002411717674851917,
+        "bolivia_metrics/ACC_non_floods/values": [
+            0.9870721252573608,
+            0.9863877934046045,
+            0.9914860121605449,
+            0.9912466566533602,
+            0.9860226022280946
+        ],
+        "bolivia_metrics/Avg_ACC/mean": 0.9347789728251129,
+        "bolivia_metrics/Avg_ACC/std": 0.005378969177276185,
+        "bolivia_metrics/Avg_ACC/values": [
+            0.939958799391505,
+            0.9383068993439224,
+            0.9296083554442345,
+            0.9269938141743522,
+            0.9390269957715505
+        ],
+        "bolivia_metrics/Loss/mean": 0.14846418410539627,
+        "bolivia_metrics/Loss/std": 0.01194247953116117,
+        "bolivia_metrics/Loss/values": [
+            0.12828168123960496,
+            0.1448263019323349,
+            0.14811106771230698,
+            0.16089928895235062,
+            0.1602025806903839
+        ]
+    },
+    {
+        "model_name": "PAGeN_R8_Maxpool",
+        "num_seeds": 5,
+        "num_trainable_params": 896874,
+        "num_total_params": 896874,
+        "params_phase_1": 896874,
+        "params_phase_2": "N/A",
+        "params_phase_ft": "N/A",
+        "test_metrics/IOU_floods/mean": 0.8274533427977234,
+        "test_metrics/IOU_floods/std": 0.004155508113321385,
+        "test_metrics/IOU_floods/values": [
+            0.8206066456904246,
+            0.8311006571695826,
+            0.8248407029407427,
+            0.8292535999025661,
+            0.8314651082853005
+        ],
+        "test_metrics/IOU_non_floods/mean": 0.9742824484018708,
+        "test_metrics/IOU_non_floods/std": 0.0008669662120422918,
+        "test_metrics/IOU_non_floods/values": [
+            0.9728341677306835,
+            0.9749763088116303,
+            0.9742221740580028,
+            0.9740402973415992,
+            0.9753392940674385
+        ],
+        "test_metrics/Avg_IOU/mean": 0.9008678955997971,
+        "test_metrics/Avg_IOU/std": 0.002479066746006944,
+        "test_metrics/Avg_IOU/values": [
+            0.8967204067105541,
+            0.9030384829906064,
+            0.8995314384993728,
+            0.9016469486220826,
+            0.9034022011763695
+        ],
+        "test_metrics/ACC_floods/mean": 0.8845136588127792,
+        "test_metrics/ACC_floods/std": 0.011053204965670253,
+        "test_metrics/ACC_floods/values": [
+            0.8906550919803303,
+            0.8834305959648622,
+            0.8722748243947013,
+            0.9021823828503838,
+            0.8740253988736187
+        ],
+        "test_metrics/ACC_non_floods/mean": 0.9902248238807996,
+        "test_metrics/ACC_non_floods/std": 0.002113351401881832,
+        "test_metrics/ACC_non_floods/values": [
+            0.9879056572234596,
+            0.9910789618381021,
+            0.9918522147533249,
+            0.9875396455484886,
+            0.992747640040623
+        ],
+        "test_metrics/Avg_ACC/mean": 0.9373692413467895,
+        "test_metrics/Avg_ACC/std": 0.004556422930904684,
+        "test_metrics/Avg_ACC/values": [
+            0.939280374601895,
+            0.9372547789014821,
+            0.932063519574013,
+            0.9448610141994362,
+            0.9333865194571209
+        ],
+        "test_metrics/Loss/mean": 0.16946808449923995,
+        "test_metrics/Loss/std": 0.009339455304581216,
+        "test_metrics/Loss/values": [
+            0.16327528407176337,
+            0.16621233721574147,
+            0.17828279708822567,
+            0.15734964062770207,
+            0.18222036349276702
+        ],
+        "bolivia_metrics/IOU_floods/mean": 0.8178050247323844,
+        "bolivia_metrics/IOU_floods/std": 0.013107159354962464,
+        "bolivia_metrics/IOU_floods/values": [
+            0.7930587107129488,
+            0.8170046049810501,
+            0.824055553953553,
+            0.8306723296957672,
+            0.8242339243186028
+        ],
+        "bolivia_metrics/IOU_non_floods/mean": 0.9636252134054288,
+        "bolivia_metrics/IOU_non_floods/std": 0.002875890753694934,
+        "bolivia_metrics/IOU_non_floods/values": [
+            0.9579493714809105,
+            0.9642499981788873,
+            0.9649392704513957,
+            0.965633122492629,
+            0.9653543044233219
+        ],
+        "bolivia_metrics/Avg_IOU/mean": 0.8907151190689067,
+        "bolivia_metrics/Avg_IOU/std": 0.007970527551749852,
+        "bolivia_metrics/Avg_IOU/values": [
+            0.8755040410969297,
+            0.8906273015799687,
+            0.8944974122024744,
+            0.8981527260941982,
+            0.8947941143709623
+        ],
+        "bolivia_metrics/ACC_floods/mean": 0.8658184315310875,
+        "bolivia_metrics/ACC_floods/std": 0.014067968736939536,
+        "bolivia_metrics/ACC_floods/values": [
+            0.856460893498956,
+            0.8494027280128038,
+            0.8704332367877455,
+            0.8903146130884805,
+            0.8624806862674516
+        ],
+        "bolivia_metrics/ACC_non_floods/mean": 0.988625954811608,
+        "bolivia_metrics/ACC_non_floods/std": 0.002923510716811786,
+        "bolivia_metrics/ACC_non_floods/values": [
+            0.9845398832137895,
+            0.9923315207642242,
+            0.9891165532806966,
+            0.9861152386995553,
+            0.9910265780997743
+        ],
+        "bolivia_metrics/Avg_ACC/mean": 0.9272221931713476,
+        "bolivia_metrics/Avg_ACC/std": 0.006529097458564637,
+        "bolivia_metrics/Avg_ACC/values": [
+            0.9205003883563727,
+            0.920867124388514,
+            0.9297748950342211,
+            0.9382149258940179,
+            0.926753632183613
+        ],
+        "bolivia_metrics/Loss/mean": 0.17690354228019714,
+        "bolivia_metrics/Loss/std": 0.015157581788515374,
+        "bolivia_metrics/Loss/values": [
+            0.1937922328710556,
+            0.1932573899626732,
+            0.17441883385181428,
+            0.153879714012146,
+            0.16916954070329665
+        ]
+    },
+    {
+        "model_name": "PAGeN_R16_Maxpool",
+        "num_seeds": 5,
+        "num_trainable_params": 561846,
+        "num_total_params": 561846,
+        "params_phase_1": 561846,
+        "params_phase_2": "N/A",
+        "params_phase_ft": "N/A",
+        "test_metrics/IOU_floods/mean": 0.8121444473910614,
+        "test_metrics/IOU_floods/std": 0.011666167432535873,
+        "test_metrics/IOU_floods/values": [
+            0.8150648216849401,
+            0.8278844297533114,
+            0.8181944548348251,
+            0.8062047951319936,
+            0.7933737355502369
+        ],
+        "test_metrics/IOU_non_floods/mean": 0.9718740683438065,
+        "test_metrics/IOU_non_floods/std": 0.0021375798469892428,
+        "test_metrics/IOU_non_floods/values": [
+            0.9734856813977227,
+            0.9739899432837636,
+            0.9733157838623973,
+            0.9696975955506516,
+            0.9688813376244981
+        ],
+        "test_metrics/Avg_IOU/mean": 0.8920092578674341,
+        "test_metrics/Avg_IOU/std": 0.006837453400914523,
+        "test_metrics/Avg_IOU/values": [
+            0.8942752515413315,
+            0.9009371865185376,
+            0.8957551193486112,
+            0.8879511953413226,
+            0.8811275365873675
+        ],
+        "test_metrics/ACC_floods/mean": 0.8730383500669907,
+        "test_metrics/ACC_floods/std": 0.022448492630312178,
+        "test_metrics/ACC_floods/values": [
+            0.843106737138119,
+            0.8960306551837135,
+            0.863929145306855,
+            0.9020789282305234,
+            0.8600462844757425
+        ],
+        "test_metrics/ACC_non_floods/mean": 0.989357530009672,
+        "test_metrics/ACC_non_floods/std": 0.004045795574973041,
+        "test_metrics/ACC_non_floods/values": [
+            0.9951254523247951,
+            0.9883375206734499,
+            0.992080313171402,
+            0.983150971331733,
+            0.9880933925469798
+        ],
+        "test_metrics/Avg_ACC/mean": 0.9311979400383313,
+        "test_metrics/Avg_ACC/std": 0.009571007988083094,
+        "test_metrics/Avg_ACC/values": [
+            0.9191160947314571,
+            0.9421840879285817,
+            0.9280047292391285,
+            0.9426149497811283,
+            0.9240698385113612
+        ],
+        "test_metrics/Loss/mean": 0.19234123112633825,
+        "test_metrics/Loss/std": 0.013966543882121847,
+        "test_metrics/Loss/values": [
+            0.1936300730953614,
+            0.16603650248919924,
+            0.19980651723841827,
+            0.20711568097273508,
+            0.19511738183597724
+        ],
+        "bolivia_metrics/IOU_floods/mean": 0.7997562817308194,
+        "bolivia_metrics/IOU_floods/std": 0.029167412385267103,
+        "bolivia_metrics/IOU_floods/values": [
+            0.8018471351328016,
+            0.8296440699283109,
+            0.8212383480145145,
+            0.8000956097182182,
+            0.7459562458602517
+        ],
+        "bolivia_metrics/IOU_non_floods/mean": 0.9585734406002473,
+        "bolivia_metrics/IOU_non_floods/std": 0.007538287114728945,
+        "bolivia_metrics/IOU_non_floods/values": [
+            0.9619766291995216,
+            0.9659962605091461,
+            0.963472752986647,
+            0.9566185206093492,
+            0.9448030396965726
+        ],
+        "bolivia_metrics/Avg_IOU/mean": 0.8791648611655333,
+        "bolivia_metrics/Avg_IOU/std": 0.018284716539638778,
+        "bolivia_metrics/Avg_IOU/values": [
+            0.8819118821661616,
+            0.8978201652187285,
+            0.8923555505005807,
+            0.8783570651637838,
+            0.8453796427784122
+        ],
+        "bolivia_metrics/ACC_floods/mean": 0.8720182089039769,
+        "bolivia_metrics/ACC_floods/std": 0.029855988475812383,
+        "bolivia_metrics/ACC_floods/values": [
+            0.8229089942460307,
+            0.8767520808989262,
+            0.8867592249032237,
+            0.912973290284708,
+            0.8606974541869957
+        ],
+        "bolivia_metrics/ACC_non_floods/mean": 0.9822967954741996,
+        "bolivia_metrics/ACC_non_floods/std": 0.009449888099000622,
+        "bolivia_metrics/ACC_non_floods/values": [
+            0.994920522726725,
+            0.9890196330417694,
+            0.9845714759988541,
+            0.9727177559484127,
+            0.970254589655237
+        ],
+        "bolivia_metrics/Avg_ACC/mean": 0.9271575021890882,
+        "bolivia_metrics/Avg_ACC/std": 0.01281066907091857,
+        "bolivia_metrics/Avg_ACC/values": [
+            0.9089147584863779,
+            0.9328858569703478,
+            0.9356653504510388,
+            0.9428455231165603,
+            0.9154760219211164
+        ],
+        "bolivia_metrics/Loss/mean": 0.17734124645590782,
+        "bolivia_metrics/Loss/std": 0.026208534995712626,
+        "bolivia_metrics/Loss/values": [
+            0.22011793106794358,
+            0.14875797033309937,
+            0.18375406712293624,
+            0.15069561824202538,
+            0.18338064551353456
+        ]
+    },
+    {
+        "model_name": "PAGeN_R32_Maxpool",
+        "num_seeds": 5,
+        "num_trainable_params": 394332,
+        "num_total_params": 394332,
+        "params_phase_1": 394332,
+        "params_phase_2": "N/A",
+        "params_phase_ft": "N/A",
+        "test_metrics/IOU_floods/mean": 0.7794267793683936,
+        "test_metrics/IOU_floods/std": 0.03448751967915031,
+        "test_metrics/IOU_floods/values": [
+            0.8186297984460343,
+            0.7245668093669797,
+            0.792741312165346,
+            0.7558954398811034,
+            0.8053005369825048
+        ],
+        "test_metrics/IOU_non_floods/mean": 0.9652843847883071,
+        "test_metrics/IOU_non_floods/std": 0.007903943915854535,
+        "test_metrics/IOU_non_floods/values": [
+            0.9732635739522608,
+            0.9514662878532316,
+            0.9684928773135904,
+            0.9619091543700617,
+            0.9712900304523905
+        ],
+        "test_metrics/Avg_IOU/mean": 0.8723555820783503,
+        "test_metrics/Avg_IOU/std": 0.021161412849737347,
+        "test_metrics/Avg_IOU/values": [
+            0.8959466861991476,
+            0.8380165486101057,
+            0.8806170947394683,
+            0.8589022971255826,
+            0.8882952837174476
+        ],
+        "test_metrics/ACC_floods/mean": 0.8704295609090348,
+        "test_metrics/ACC_floods/std": 0.021980663764541507,
+        "test_metrics/ACC_floods/values": [
+            0.8677034552314148,
+            0.9123229741113732,
+            0.8666388409413249,
+            0.8501783445528085,
+            0.8553041897082528
+        ],
+        "test_metrics/ACC_non_floods/mean": 0.9830230513705219,
+        "test_metrics/ACC_non_floods/std": 0.010422352323022653,
+        "test_metrics/ACC_non_floods/values": [
+            0.9915066373462601,
+            0.9632857580734312,
+            0.9867926033726651,
+            0.9823278241439901,
+            0.9912024339162635
+        ],
+        "test_metrics/Avg_ACC/mean": 0.9267263061397785,
+        "test_metrics/Avg_ACC/std": 0.007110003283695856,
+        "test_metrics/Avg_ACC/values": [
+            0.9296050462888374,
+            0.9378043660924023,
+            0.926715722156995,
+            0.9162530843483994,
+            0.9232533118122581
+        ],
+        "test_metrics/Loss/mean": 0.20228642846147218,
+        "test_metrics/Loss/std": 0.014572769328214361,
+        "test_metrics/Loss/values": [
+            0.18641570955514908,
+            0.22419426875809828,
+            0.18694679774343967,
+            0.21200829620162645,
+            0.20186707004904747
+        ],
+        "bolivia_metrics/IOU_floods/mean": 0.7700354334480186,
+        "bolivia_metrics/IOU_floods/std": 0.052709790206734934,
+        "bolivia_metrics/IOU_floods/values": [
+            0.8189805685646209,
+            0.6707059777068467,
+            0.7918222607813982,
+            0.7650200824930805,
+            0.8036482776941468
+        ],
+        "bolivia_metrics/IOU_non_floods/mean": 0.949721515419807,
+        "bolivia_metrics/IOU_non_floods/std": 0.016724650670703764,
+        "bolivia_metrics/IOU_non_floods/values": [
+            0.9630819081870484,
+            0.9173629233238728,
+            0.9586300299950977,
+            0.9501442034389782,
+            0.9593885121540379
+        ],
+        "bolivia_metrics/Avg_IOU/mean": 0.8598784744339127,
+        "bolivia_metrics/Avg_IOU/std": 0.0346844071241309,
+        "bolivia_metrics/Avg_IOU/values": [
+            0.8910312383758346,
+            0.7940344505153598,
+            0.875226145388248,
+            0.8575821429660293,
+            0.8815183949240923
+        ],
+        "bolivia_metrics/ACC_floods/mean": 0.8705312591722925,
+        "bolivia_metrics/ACC_floods/std": 0.01819120620443095,
+        "bolivia_metrics/ACC_floods/values": [
+            0.8832259886692769,
+            0.8890547208577235,
+            0.8390300768118911,
+            0.8617856687951,
+            0.8795598407274701
+        ],
+        "bolivia_metrics/ACC_non_floods/mean": 0.9735237467972144,
+        "bolivia_metrics/ACC_non_floods/std": 0.018726629999046143,
+        "bolivia_metrics/ACC_non_floods/values": [
+            0.9848301084596376,
+            0.9370446823720291,
+            0.9884707753351378,
+            0.9755396877668988,
+            0.981733480052369
+        ],
+        "bolivia_metrics/Avg_ACC/mean": 0.9220275029847536,
+        "bolivia_metrics/Avg_ACC/std": 0.008703285971448961,
+        "bolivia_metrics/Avg_ACC/values": [
+            0.9340280485644572,
+            0.9130497016148763,
+            0.9137504260735145,
+            0.9186626782809995,
+            0.9306466603899195
+        ],
+        "bolivia_metrics/Loss/mean": 0.1897240716218948,
+        "bolivia_metrics/Loss/std": 0.017017960873973233,
+        "bolivia_metrics/Loss/values": [
+            0.18491789549589158,
+            0.22215134501457215,
+            0.18922458589076996,
+            0.17780448198318483,
+            0.1745220497250557
+        ]
+    }
+]

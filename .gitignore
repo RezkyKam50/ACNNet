@@ -1,0 +1,17 @@
+*.tif
+*.png
+*.jpg
+*.jpeg
+*.pth
+*.pt
+.venv
+*.aux
+*.pdf
+*.log
+*.out
+*.tex
+*.tar.gz
+*.geojson
+__pycache__
+laporan_latex
+*.tfevents.*
