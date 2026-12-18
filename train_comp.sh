@@ -1,0 +1,2 @@
+python train.py --competition --epochs 100 --loss_func tversky --batch_size 6 --ablate_only optical --version CompModel_6Channels
+python train.py --competition --epochs 100 --loss_func tversky --batch_size 6 --ablate_only optical --3c --version CompModel_3Channels

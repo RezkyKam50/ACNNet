@@ -1,0 +1,2 @@
+python train.py --epochs 100 --loss_func tversky --batch_size 6 --topology 48 96 192 384 768 --ablate_only optical --version ProposedModel_6Channels_Ext_Topo
+python train.py --epochs 100 --loss_func tversky --batch_size 6 --topology 48 96 192 384 768 --ablate_only optical --3c --version ProposedModel_3Channels_Ext_Topo

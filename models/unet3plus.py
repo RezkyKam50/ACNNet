@@ -395,34 +395,54 @@ class PAGeN(nn.Module):
             )
         return self.y1(d1)
 
-    
-    def get_water_feats(self, optical):
-        blue        = optical[:, 1:2]    # B2
-        green       = optical[:, 2:3]    # B3
-        red_edge1   = optical[:, 4:5]    # B5
-        red_edge2   = optical[:, 5:6]    # B6
-        broad_nir   = optical[:, 7:8]    # B8
-        swir1       = optical[:, 11:12]  # SWIR1
-        swir2       = optical[:, 12:13]  # B12
-        red         = optical[:, 3:4]    # Red
-
-        # Classical RM
-        ndvi        = (broad_nir - red) / (broad_nir + red + 1e-6) # flooded veggies
-        mndwi1      = (green - swir1) / (green + swir1 + 1e-6)
-        mndwi2      = (green - swir2) / (green + swir2 + 1e-6)
-
-        return torch.cat([ndvi, mndwi1, mndwi2], dim=1)
-        
-    def forward(self, sar, optical, dem, pw):
-        # note: were not using sar, dem and pw since the gt annotation is covered by cloud.
-        SIXB_IDX    = [1, 2, 3, 7, 11, 12]  # Blue, Green, Red, Broad NIR, SWIR-1, SWIR-2
-        EXT_IDX     =      [0, 4, 5, 6, 8]  # Coastal, RedEdge-1, RedEdge-2, RedEdge-3, Narrow-NIR
-        CLOUD_IDX   =              [9, 10]  # Water Vapor, Cirrus
-        # ext somewhat unreliable
-
-        # opt         = self.get_water_feats(optical)
-        opt = optical[:, SIXB_IDX, :, :]
-
-        skips = self.encode(opt)
+    def forward(self, x):
+        skips = self.encode(x)
         out = self.decode(skips) 
         return out
+
+
+
+'''
+
+NCA Paper lists
+
+https://share.google/aimode/u3imAldmUEB5s9eug
+
+Shallow Water Eq.
+
+Shallow Water Equations (SWE) come in several forms depending on dimensionality, wave approximations, and physical effects.⁠Wikipedia +1
+
+Core Forms & Dimensionality
+
+• 2D Depth-Averaged SWE: Integrates 3D incompressible Navier–Stokes equations over depth assuming hydrostatic pressure, tracking water depth/surface elevation and horizontal velocity components (u, v).⁠Hydrologic Engineering Center (.mil) +2
+• 1D SWE (Saint-Venant Equations): Simplifies flow along a single direction for open channels, rivers, and surface runoff.⁠HAL.science +1
+• Linearized SWE: Assumes small surface disturbances compared to resting depth (𝜂
+≪𝐻
+⁠), dropping nonlinear advection terms to study waves like tides, Rossby waves, and Kelvin waves—see the Cerebras Shallow-Water Equations project.⁠Cerebras +1
+
+Simplified & Extended Variants
+
+• Dynamic Wave: Retains full inertia, pressure gradient, gravity, and friction terms for fast-changing flows and steep waves.
+• Diffusive Wave: Drops local and convective acceleration terms when friction dominates, balancing surface slope against bed friction.
+• Kinematic Wave: Simplifies momentum further to a balance between gravity and friction, suited for steady or gradually varying overland flow.
+• Reduced-Gravity & Layered SWE: Models vertically stratified or multi-layer fluids with density differences.
+• Boussinesq-Type Extensions: Adds non-hydrostatic frequency dispersion to better capture shorter or steeper surface waves.
+• Rotating / Geophysical SWE: Includes Coriolis terms (such as a β-plane approximation) plus wind stress and bottom friction for ocean and atmospheric dynamics.⁠YouTube·HEC RAS +3
+For a compact fluid-simulation derivation, see the LIRIS Shallow Water Equations chapter.⁠Centre national de la recherche scientifique (CNRS)
+If you share your application (such as river hydraulics, coastal/ocean modeling, flood inundation, or graphics/simulation) and preferred mathematical form (conservative vs. non-conservative, 1D vs. 2D), I can write out the exact equations and boundary conditions for your setup.
+
+PINNs vs PINOs
+
+
+Core Differences
+
+• What they learn: PINNs approximate a single solution function for fixed parameters, boundary conditions, or geometries. PINOs learn a mapping between function spaces (like initial conditions, material fields, or boundary inputs to full solution fields).
+• Generalization & speed: If parameters change in a PINN, you usually retrain from scratch. Once trained, a PINO handles new parameter instances or varying resolutions much faster per query, often with optional test-time fine-tuning.
+• Physics enforcement: PINNs compute spatial/temporal derivatives directly with respect to input coordinates via automatic differentiation inside the loss function. PINOs combine neural operator architectures (such as Fourier Neural Operators) with PDE residual losses and data.
+
+When to Use Which
+
+• Choose PINNs when: You have a single PDE instance, irregular geometries or mesh-free setups, sparse noisy observations, or an inverse/parameter-identification problem where retraining for one setup is acceptable. Watch out for stiff optimization, sharp gradients, and spectral bias.
+• Choose PINOs when: You need fast repeated evaluations across many initial conditions, coefficients, or geometries, or want resolution-invariant surrogates that still ground predictions in governing equations. They require higher upfront operator training costs and careful balancing of data and PDE loss terms.
+
+'''

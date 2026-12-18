@@ -118,35 +118,7 @@ class Ghost_Unet(nn.Module):
 
         self.final = nn.Conv2d(filters[0], out_ch, kernel_size=1)
 
-    def get_water_feats(self, optical):
-        blue        = optical[:, 1:2]    # B2
-        green       = optical[:, 2:3]    # B3
-        red_edge1   = optical[:, 4:5]    # B5
-        red_edge2   = optical[:, 5:6]    # B6
-        broad_nir   = optical[:, 7:8]    # B8
-        swir1       = optical[:, 11:12]  # SWIR1
-        swir2       = optical[:, 12:13]  # B12
-        red         = optical[:, 3:4]    # Red
-
-        # Classical RM
-        ndvi        = (broad_nir - red) / (broad_nir + red + 1e-6) # flooded veggies
-        mndwi1      = (green - swir1) / (green + swir1 + 1e-6)
-        mndwi2      = (green - swir2) / (green + swir2 + 1e-6)
-
-        return torch.cat([ndvi, mndwi1, mndwi2], dim=1)
-
-    def forward(self, sar, optical, dem, pw):
-        # x = self.get_water_feats(optical)
-        # x = self.get_water_feats(optical)
-        # note: were not using sar, dem and pw since the gt annotation is covered by cloud.
-        SIXB_IDX    = [1, 2, 3, 7, 11, 12]  # Blue, Green, Red, Broad NIR, SWIR-1, SWIR-2
-        EXT_IDX     =      [0, 4, 5, 6, 8]  # Coastal, RedEdge-1, RedEdge-2, RedEdge-3, Narrow-NIR
-        CLOUD_IDX   =              [9, 10]  # Water Vapor, Cirrus
-        # ext somewhat unreliable
-
-        # opt         = self.get_water_feats(optical)
-        x = optical[:, SIXB_IDX, :, :]
-
+    def forward(self, x):
         x0_0 = self.GBneck0_0(x)
         x1_0 = self.GBneck1_0(self.pool(x0_0))
         x0_1 = self.GBneck0_1(torch.cat([x0_0, self.Up(x1_0)], 1))

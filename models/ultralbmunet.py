@@ -5,7 +5,6 @@ from timm.models.layers import trunc_normal_
 import math
 from mamba_ssm import Mamba
 
-
 class DepthwiseSeparableConvBNAct(nn.Module):
     def __init__(self, in_ch, out_ch, kernel_size=3, stride=1, padding=1, act_layer=nn.GELU):
         super().__init__()
@@ -263,34 +262,7 @@ class UltraLBM_UNet(nn.Module):
             if m.bias is not None:
                 m.bias.data.zero_()
 
-    def get_water_feats(self, optical):
-        blue        = optical[:, 1:2]    # B2
-        green       = optical[:, 2:3]    # B3
-        red_edge1   = optical[:, 4:5]    # B5
-        red_edge2   = optical[:, 5:6]    # B6
-        broad_nir   = optical[:, 7:8]    # B8
-        swir1       = optical[:, 11:12]  # SWIR1
-        swir2       = optical[:, 12:13]  # B12
-        red         = optical[:, 3:4]    # Red
-
-        # Classical RM
-        ndvi        = (broad_nir - red) / (broad_nir + red + 1e-6) # flooded veggies
-        mndwi1      = (green - swir1) / (green + swir1 + 1e-6)
-        mndwi2      = (green - swir2) / (green + swir2 + 1e-6)
-
-        return torch.cat([ndvi, mndwi1, mndwi2], dim=1)
-
-    def forward(self, sar, optical, dem, pw):
-        # x = self.get_water_feats(optical)
-        # note: were not using sar, dem and pw since the gt annotation is covered by cloud.
-        SIXB_IDX    = [1, 2, 3, 7, 11, 12]  # Blue, Green, Red, Broad NIR, SWIR-1, SWIR-2
-        EXT_IDX     =      [0, 4, 5, 6, 8]  # Coastal, RedEdge-1, RedEdge-2, RedEdge-3, Narrow-NIR
-        CLOUD_IDX   =              [9, 10]  # Water Vapor, Cirrus
-        # ext somewhat unreliable
-
-        # opt         = self.get_water_feats(optical)
-        x = optical[:, SIXB_IDX, :, :]
-
+    def forward(self, x):
         out = F.gelu(F.max_pool2d(self.ebn1(self.encoder1(x)), 2, 2))
         t1 = out  # b, c0, H/2, W/2
 

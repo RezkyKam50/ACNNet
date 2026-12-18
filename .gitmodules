@@ -1,0 +1,6 @@
+[submodule "extra/mamba"]
+	path = extra/mamba
+	url = git@github.com:state-spaces/mamba.git
+[submodule "models/deepkanseg/Medical-SAM-Adapter"]
+	path = models/deepkanseg/Medical-SAM-Adapter
+	url = git@github.com:ImprintLab/Medical-SAM-Adapter.git

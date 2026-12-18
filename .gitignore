@@ -8,6 +8,7 @@
 *.aux
 *.pdf
 *.log
+logs
 *.out
 *.tex
 *.tar.gz
